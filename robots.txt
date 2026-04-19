@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Block common sensitive paths (none here, but kept for safety)
+Disallow: /.git/
+Disallow: /.vscode/
+Disallow: /node_modules/
+
+# Sitemap
+Sitemap: https://iamjkc.space/sitemap.xml
+
+# Crawl politeness
+Crawl-delay: 1

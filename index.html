@@ -1,0 +1,1906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<!-- Primary Meta Tags -->
+<title>Jan Kevin Cadampog — .NET & Software Developer | Cebu, Philippines</title>
+<meta name="title" content="Jan Kevin Cadampog — .NET & Software Developer | Cebu, Philippines" />
+<meta name="description" content=".NET Developer and Software Engineer based in Cebu, Philippines. Building enterprise solutions across healthcare, automotive, and logistics with C#, Angular, and SQL Server." />
+<meta name="keywords" content="Jan Kevin Cadampog, JKC, .NET Developer, Software Developer, Full Stack Developer, Angular Developer, C# Developer, Web Developer Cebu, Software Engineer Philippines, ASP.NET MVC, Enterprise Software Development, Fujitsu Developer, OSL International" />
+<meta name="author" content="Jan Kevin Cadampog" />
+<meta name="robots" content="index, follow" />
+<meta name="googlebot" content="index, follow" />
+<meta name="language" content="English" />
+<meta name="revisit-after" content="7 days" />
+<meta name="theme-color" content="#000000" />
+<meta name="color-scheme" content="dark" />
+<link rel="canonical" href="https://iamjkc.space/" />
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://iamjkc.space/" />
+<meta property="og:title" content="Jan Kevin Cadampog — .NET & Software Developer" />
+<meta property="og:description" content=".NET Developer and Software Engineer based in Cebu, Philippines. Enterprise solutions across healthcare, automotive, and logistics." />
+<meta property="og:image" content="https://iamjkc.space/assets/img/main.webp" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Jan Kevin Cadampog — .NET & Software Developer" />
+<meta property="og:site_name" content="Jan Kevin Cadampog" />
+<meta property="og:locale" content="en_US" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content="https://iamjkc.space/" />
+<meta name="twitter:title" content="Jan Kevin Cadampog — .NET & Software Developer" />
+<meta name="twitter:description" content=".NET Developer and Software Engineer based in Cebu, Philippines. Enterprise solutions across healthcare, automotive, and logistics." />
+<meta name="twitter:image" content="https://iamjkc.space/assets/img/main.webp" />
+<meta name="twitter:image:alt" content="Jan Kevin Cadampog — .NET & Software Developer" />
+<meta name="twitter:creator" content="@iamprincejkc" />
+
+<!-- Favicons -->
+<link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
+<link rel="mask-icon" href="assets/img/favicon.ico" color="#ffb547" />
+
+<!-- Web Manifest -->
+<link rel="manifest" href="site.webmanifest" />
+
+<!-- Google Sans Flex (fallback to Google Sans via system) — using Google Sans from fonts.googleapis -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Roboto+Flex:opsz,wght@8..144,300..700&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+
+<style>
+  /* ============================================================
+     ANTIGRAVITY DESIGN TOKENS (from DESIGN.md)
+     ============================================================ */
+  :root {
+    /* Typography — Google Sans Flex via Roboto Flex fallback */
+    --font-primary: "Roboto Flex", "Google Sans", system-ui, sans-serif;
+    --font-mono: "Google Sans Code", ui-monospace, "SF Mono", monospace;
+
+    --fs-xs: 12.5px;
+    --fs-sm: 14.5px;
+    --fs-md: 16px;
+    --fs-lg: 17.5px;
+    --fs-xl: 24px;
+    --fs-2xl: 28px;
+    --fs-3xl: 32px;
+    --fs-4xl: 42px;
+
+    --fw-base: 400;
+    --lh-base: 1.5;
+
+    /* Semantic colors */
+    --color-text-primary: #f5f5f7;           /* inverted for dark surface */
+    --color-text-secondary: #b4b6bd;
+    --color-text-tertiary: #6a6a71;
+    --color-text-on-light: #121317;
+
+    --color-surface-base: #000000;
+    --color-surface-elev-1: #0a0a0c;
+    --color-surface-elev-2: #121317;
+    --color-surface-muted: #b7bfd9;
+
+    --color-border: rgba(255, 255, 255, 0.08);
+    --color-border-strong: rgba(255, 255, 255, 0.16);
+
+    /* Antigravity accent — sampled feeling: electric amber/blue gradient */
+    --accent-a: #ffb547;   /* warm amber */
+    --accent-b: #4285f4;   /* google blue */
+    --accent-c: #a6c8ff;   /* soft sky */
+    --accent-glow: rgba(255, 181, 71, 0.35);
+
+    /* Spacing */
+    --s-1: 2px;
+    --s-2: 4px;
+    --s-3: 6px;
+    --s-4: 8px;
+    --s-5: 10px;
+    --s-6: 16px;
+    --s-7: 24px;
+    --s-8: 36px;
+    --s-9: 56px;
+    --s-10: 96px;
+
+    /* Radius */
+    --r-xs: 4px;
+    --r-md: 12px;
+    --r-lg: 20px;
+    --r-pill: 9999px;
+
+    /* Motion */
+    --dur-instant: 150ms;
+    --dur-fast: 300ms;
+    --dur-med: 600ms;
+    --ease-out: cubic-bezier(.2, .7, .2, 1);
+    --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  }
+
+  /* ============================================================
+     RESET & BASE
+     ============================================================ */
+  *,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-primary);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-base);
+    line-height: var(--lh-base);
+    color: var(--color-text-primary);
+    background: var(--color-surface-base);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+
+  /* Focus-visible — required by DESIGN.md */
+  :focus { outline: none; }
+  :focus-visible {
+    outline: 2px solid var(--accent-a);
+    outline-offset: 3px;
+    border-radius: var(--r-xs);
+  }
+
+  ::selection { background: var(--accent-a); color: #000; }
+
+  /* ============================================================
+     CANVAS LAYERS (orb + ambient particles)
+     ============================================================ */
+  .canvas-layer {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+  }
+  #orb-canvas { z-index: 1; }
+  #particles-canvas { z-index: 0; }
+
+  /* Radial vignette for depth */
+  .vignette {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 0%, transparent 0%, rgba(0,0,0,0.4) 70%, rgba(0,0,0,0.8) 100%),
+      radial-gradient(ellipse at bottom, transparent 0%, rgba(0,0,0,0.6) 100%);
+  }
+
+  main, header, footer { position: relative; z-index: 3; }
+
+  /* ============================================================
+     GRID LINES — subtle background grid, Antigravity signature
+     ============================================================ */
+  .grid-lines {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image:
+      linear-gradient(to right, #fff 1px, transparent 1px),
+      linear-gradient(to bottom, #fff 1px, transparent 1px);
+    background-size: 80px 80px;
+    mask-image: radial-gradient(ellipse 70% 50% at 50% 40%, black 0%, transparent 80%);
+  }
+
+  /* ============================================================
+     NAV
+     ============================================================ */
+  .nav {
+    position: fixed;
+    top: var(--s-7);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 50;
+    padding: var(--s-4) var(--s-3);
+    background: rgba(10, 10, 12, 0.6);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    border: 1px solid var(--color-border);
+    border-radius: var(--r-pill);
+    display: flex;
+    align-items: center;
+    gap: var(--s-2);
+    transition: all var(--dur-fast) var(--ease-out);
+  }
+  .nav--scrolled {
+    background: rgba(10, 10, 12, 0.85);
+    border-color: var(--color-border-strong);
+  }
+  .nav__logo {
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: var(--s-3) var(--s-6);
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+  }
+  .nav__logo-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, var(--accent-a), #d97706);
+    box-shadow: 0 0 12px var(--accent-glow);
+  }
+  .nav__links {
+    display: flex;
+    list-style: none;
+    gap: 0;
+  }
+  .nav__link {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+    padding: var(--s-4) var(--s-6);
+    border-radius: var(--r-pill);
+    transition: all var(--dur-instant) var(--ease-out);
+    position: relative;
+  }
+  .nav__link:hover { color: var(--color-text-primary); background: rgba(255,255,255,0.04); }
+  .nav__link.is-active {
+    color: var(--color-text-primary);
+    background: rgba(255,255,255,0.06);
+  }
+  .nav__cta {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: var(--s-4) var(--s-6);
+    background: var(--color-text-primary);
+    color: var(--color-text-on-light);
+    border-radius: var(--r-pill);
+    transition: all var(--dur-instant) var(--ease-out);
+  }
+  .nav__cta:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(255,255,255,0.15); }
+  .nav__toggle { display: none; padding: var(--s-4) var(--s-5); }
+
+  /* ============================================================
+     LAYOUT
+     ============================================================ */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--s-7);
+  }
+  section {
+    padding: var(--s-10) 0;
+    position: relative;
+  }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-4);
+    margin-bottom: var(--s-7);
+  }
+  .eyebrow::before {
+    content: "";
+    width: 32px; height: 1px;
+    background: var(--color-text-secondary);
+  }
+
+  .section-title {
+    font-size: clamp(var(--fs-3xl), 5vw, var(--fs-4xl));
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: var(--s-7);
+    max-width: 20ch;
+  }
+  .section-title em {
+    font-style: normal;
+    background: linear-gradient(120deg, var(--accent-a), var(--accent-c) 60%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* ============================================================
+     HERO
+     ============================================================ */
+  .hero {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    padding-top: 120px;
+    padding-bottom: var(--s-10);
+    text-align: center;
+  }
+  .hero__inner {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 var(--s-7);
+  }
+  .hero__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-4);
+    padding: var(--s-3) var(--s-6);
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--color-border);
+    border-radius: var(--r-pill);
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.05em;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--s-8);
+  }
+  .hero__badge-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: #4ade80;
+    box-shadow: 0 0 8px #4ade80;
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%      { opacity: 0.5; transform: scale(0.85); }
+  }
+
+  .hero__title {
+    font-size: clamp(44px, 9vw, 104px);
+    font-weight: 400;
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    margin-bottom: var(--s-8);
+  }
+  .hero__title-line {
+    display: block;
+    overflow: hidden;
+  }
+  .hero__title-word {
+    display: inline-block;
+    animation: rise 1s var(--ease-out) both;
+  }
+  .hero__title-word--accent {
+    font-style: italic;
+    font-weight: 300;
+    background: linear-gradient(120deg, var(--accent-a) 0%, #ffd48a 50%, var(--accent-c) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  @keyframes rise {
+    from { transform: translateY(110%); opacity: 0; }
+    to   { transform: translateY(0); opacity: 1; }
+  }
+
+  .hero__subtitle {
+    font-size: clamp(var(--fs-lg), 2vw, var(--fs-xl));
+    line-height: 1.4;
+    color: var(--color-text-secondary);
+    max-width: 58ch;
+    margin: 0 auto var(--s-9);
+    animation: fade-up 1s var(--ease-out) 0.5s both;
+  }
+  @keyframes fade-up {
+    from { transform: translateY(20px); opacity: 0; }
+    to   { transform: translateY(0); opacity: 1; }
+  }
+
+  .hero__actions {
+    display: flex;
+    gap: var(--s-6);
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: fade-up 1s var(--ease-out) 0.7s both;
+  }
+
+  .btn {
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    padding: var(--s-6) var(--s-8);
+    border-radius: var(--r-pill);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-4);
+    transition: all var(--dur-fast) var(--ease-out);
+    border: 1px solid transparent;
+    position: relative;
+    overflow: hidden;
+  }
+  .btn--primary {
+    background: var(--color-text-primary);
+    color: var(--color-text-on-light);
+  }
+  .btn--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(255,255,255,0.2);
+  }
+  .btn--primary::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 30%, rgba(255,181,71,0.3) 50%, transparent 70%);
+    transform: translateX(-100%);
+    transition: transform var(--dur-med) var(--ease-out);
+  }
+  .btn--primary:hover::before { transform: translateX(100%); }
+
+  .btn--ghost {
+    background: transparent;
+    color: var(--color-text-primary);
+    border-color: var(--color-border-strong);
+  }
+  .btn--ghost:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(255,255,255,0.28);
+    transform: translateY(-2px);
+  }
+
+  .hero__meta {
+    margin-top: var(--s-10);
+    display: flex;
+    gap: var(--s-9);
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: fade-up 1s var(--ease-out) 0.9s both;
+  }
+  .hero__meta-item {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-text-tertiary);
+    display: flex;
+    align-items: center;
+    gap: var(--s-4);
+  }
+  .hero__meta-item strong {
+    color: var(--color-text-primary);
+    font-weight: 500;
+  }
+
+  .hero__scroll {
+    position: absolute;
+    bottom: var(--s-8);
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-text-tertiary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--s-3);
+    animation: fade-up 1s var(--ease-out) 1.1s both;
+  }
+  .hero__scroll-line {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, var(--color-text-tertiary), transparent);
+    animation: scroll-line 2s ease-in-out infinite;
+  }
+  @keyframes scroll-line {
+    0%   { transform: scaleY(0); transform-origin: top; }
+    50%  { transform: scaleY(1); transform-origin: top; }
+    51%  { transform-origin: bottom; }
+    100% { transform: scaleY(0); transform-origin: bottom; }
+  }
+
+  /* ============================================================
+     ABOUT
+     ============================================================ */
+  .about {
+    padding-top: var(--s-9);
+  }
+  .about__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s-10);
+    align-items: start;
+  }
+  .about__lead {
+    font-size: clamp(var(--fs-xl), 2.2vw, var(--fs-2xl));
+    font-weight: 300;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    color: var(--color-text-primary);
+  }
+  .about__body {
+    font-size: var(--fs-lg);
+    line-height: 1.55;
+    color: var(--color-text-secondary);
+    margin-top: var(--s-7);
+  }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--color-border);
+    border: 1px solid var(--color-border);
+    border-radius: var(--r-md);
+    overflow: hidden;
+  }
+  .stat-card {
+    background: var(--color-surface-elev-1);
+    padding: var(--s-8);
+    position: relative;
+    overflow: hidden;
+    transition: background var(--dur-fast) var(--ease-out);
+  }
+  .stat-card:hover { background: var(--color-surface-elev-2); }
+  .stat-card__num {
+    font-size: var(--fs-4xl);
+    font-weight: 300;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    background: linear-gradient(120deg, var(--accent-a), var(--accent-c));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: block;
+    margin-bottom: var(--s-4);
+  }
+  .stat-card__label {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+  }
+
+  /* ============================================================
+     PROJECTS
+     ============================================================ */
+  .projects__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    background: var(--color-border);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .project {
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    gap: var(--s-8);
+    padding: var(--s-8) 0;
+    background: var(--color-surface-base);
+    align-items: start;
+    transition: background var(--dur-fast) var(--ease-out);
+    position: relative;
+    overflow: hidden;
+  }
+  .project::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent 0%, rgba(255,181,71,0.04) 50%, transparent 100%);
+    opacity: 0;
+    transition: opacity var(--dur-fast) var(--ease-out);
+    pointer-events: none;
+  }
+  .project:hover { background: var(--color-surface-elev-1); }
+  .project:hover::before { opacity: 1; }
+  .project__num {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.1em;
+    color: var(--color-text-tertiary);
+    padding-top: var(--s-4);
+  }
+  .project__main {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: var(--s-8);
+  }
+  .project__thumb {
+    width: 200px;
+    height: 130px;
+    border-radius: var(--r-md);
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    position: relative;
+  }
+  .project__thumb img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform var(--dur-med) var(--ease-out);
+  }
+  .project:hover .project__thumb img { transform: scale(1.05); }
+
+  .project__content { min-width: 0; }
+  .project__title {
+    font-size: var(--fs-xl);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin-bottom: var(--s-4);
+  }
+  .project__desc {
+    font-size: var(--fs-md);
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+    margin-bottom: var(--s-6);
+  }
+  .project__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-3);
+  }
+  .tag {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+    padding: var(--s-2) var(--s-5);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--r-pill);
+  }
+  .project__action {
+    align-self: center;
+    padding-top: var(--s-6);
+  }
+  .project__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-3);
+    padding: var(--s-5) var(--s-6);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--r-pill);
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-text-primary);
+    transition: all var(--dur-instant) var(--ease-out);
+    white-space: nowrap;
+  }
+  .project__link:hover {
+    background: var(--color-text-primary);
+    color: var(--color-text-on-light);
+    border-color: var(--color-text-primary);
+  }
+  .project__link i { font-size: 14px; transition: transform var(--dur-instant) var(--ease-out); }
+  .project__link:hover i { transform: translate(2px, -2px); }
+
+  .project__link--disabled {
+    opacity: 0.4;
+    pointer-events: none;
+  }
+
+  /* ============================================================
+     EXPERIENCE
+     ============================================================ */
+  .experience__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-7);
+  }
+  .exp {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: var(--s-8);
+    padding: var(--s-8) 0;
+    border-top: 1px solid var(--color-border);
+    position: relative;
+  }
+  .exp__period {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.08em;
+    color: var(--color-text-secondary);
+    padding-top: var(--s-3);
+  }
+  .exp__company {
+    font-size: var(--fs-xl);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin-bottom: var(--s-3);
+  }
+  .exp__role {
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+    color: var(--accent-a);
+    margin-bottom: var(--s-5);
+    letter-spacing: 0.02em;
+  }
+  .exp__desc {
+    color: var(--color-text-secondary);
+    font-size: var(--fs-md);
+    line-height: 1.55;
+    max-width: 60ch;
+  }
+
+  /* ============================================================
+     SKILLS
+     ============================================================ */
+  .skills__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1px;
+    background: var(--color-border);
+    border: 1px solid var(--color-border);
+    border-radius: var(--r-md);
+    overflow: hidden;
+  }
+  .skill {
+    background: var(--color-surface-elev-1);
+    padding: var(--s-8) var(--s-6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--s-5);
+    transition: all var(--dur-fast) var(--ease-out);
+    position: relative;
+    overflow: hidden;
+  }
+  .skill::before {
+    content: "";
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 140%; height: 140%;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 50%);
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform var(--dur-fast) var(--ease-out);
+    pointer-events: none;
+  }
+  .skill:hover { background: var(--color-surface-elev-2); }
+  .skill:hover::before { transform: translate(-50%, -50%) scale(1); }
+  .skill img {
+    width: 44px; height: 44px;
+    object-fit: contain;
+    position: relative; z-index: 1;
+    transition: transform var(--dur-fast) var(--ease-out);
+    filter: brightness(0.95);
+  }
+  .skill:hover img { transform: scale(1.15) rotate(-4deg); }
+  .skill__name {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.05em;
+    text-align: center;
+    color: var(--color-text-secondary);
+    position: relative; z-index: 1;
+  }
+  .skill:hover .skill__name { color: var(--color-text-primary); }
+
+  /* ============================================================
+     FAMILY TREE
+     ============================================================ */
+  .family {
+    text-align: center;
+  }
+  .family__intro {
+    max-width: 52ch;
+    margin: 0 auto var(--s-10);
+    color: var(--color-text-secondary);
+    font-size: var(--fs-lg);
+    line-height: 1.55;
+  }
+  .tree { text-align: center; --line: rgba(255,255,255,0.14); }
+  .tree ul {
+    padding-top: var(--s-7);
+    position: relative;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .tree li {
+    position: relative;
+    padding: var(--s-8) var(--s-5) 0;
+  }
+  .tree li::before, .tree li::after {
+    content: "";
+    position: absolute;
+    top: 0; right: 50%;
+    border-top: 1px solid var(--line);
+    width: 50%; height: var(--s-7);
+  }
+  .tree li::after {
+    right: auto; left: 50%;
+    border-left: 1px solid var(--line);
+    height: var(--s-10);
+  }
+  .tree li:only-child::after, .tree li:only-child::before { display: none; }
+  .tree ul ul::before {
+    content: "";
+    position: absolute;
+    top: calc(var(--s-10) * -1 + 2px);
+    left: 50%;
+    border-left: 1px solid var(--line);
+    width: 0;
+    height: var(--s-10);
+  }
+  .tree li a {
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+    vertical-align: top;
+  }
+  .tree li a + a { margin-left: var(--s-7); }
+  .tree li a + a::before {
+    content: "";
+    position: absolute;
+    border-bottom: 1px solid var(--line);
+    top: 38px; left: -24px;
+    width: 24px; height: 20px;
+    display: block;
+  }
+  .person {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform var(--dur-fast) var(--ease-out);
+  }
+  .person:hover { transform: translateY(-4px); }
+  .person__avatar {
+    width: 76px; height: 76px;
+    border-radius: 50%;
+    border: 1px solid var(--color-border-strong);
+    object-fit: cover;
+    margin-bottom: var(--s-4);
+    transition: border-color var(--dur-fast) var(--ease-out);
+  }
+  .person:hover .person__avatar {
+    border-color: var(--accent-a);
+    box-shadow: 0 0 0 3px rgba(255,181,71,0.15), 0 0 24px rgba(255,181,71,0.3);
+  }
+  .person__name {
+    font-size: var(--fs-sm);
+    font-weight: 500;
+  }
+  .person__rel {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-text-tertiary);
+  }
+
+  /* ============================================================
+     CONTACT
+     ============================================================ */
+  .contact {
+    text-align: center;
+    padding-bottom: var(--s-10);
+  }
+  .contact__title {
+    font-size: clamp(48px, 7vw, 84px);
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: var(--s-8);
+  }
+  .contact__title em {
+    font-style: italic;
+    background: linear-gradient(120deg, var(--accent-a), var(--accent-c));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .contact__email {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-5);
+    font-size: var(--fs-xl);
+    color: var(--color-text-primary);
+    padding: var(--s-6) var(--s-8);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--r-pill);
+    margin-bottom: var(--s-10);
+    transition: all var(--dur-fast) var(--ease-out);
+  }
+  .contact__email:hover {
+    border-color: var(--accent-a);
+    background: rgba(255,181,71,0.06);
+  }
+  .contact__socials {
+    display: flex;
+    gap: var(--s-5);
+    justify-content: center;
+  }
+  .social {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    border: 1px solid var(--color-border-strong);
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    color: var(--color-text-secondary);
+    transition: all var(--dur-fast) var(--ease-out);
+  }
+  .social:hover {
+    color: var(--color-text-primary);
+    border-color: var(--color-text-primary);
+    background: var(--color-surface-elev-2);
+    transform: translateY(-3px);
+  }
+
+  /* ============================================================
+     FOOTER
+     ============================================================ */
+  .footer {
+    padding: var(--s-9) 0 var(--s-8);
+    border-top: 1px solid var(--color-border);
+    text-align: center;
+  }
+  .footer__text {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.05em;
+    color: var(--color-text-tertiary);
+  }
+
+  /* ============================================================
+     ARCHIVE LINK
+     ============================================================ */
+  .archive {
+    margin: var(--s-9) auto 0;
+    max-width: 620px;
+    padding: 0 var(--s-7);
+  }
+  .archive__card {
+    display: flex;
+    align-items: center;
+    gap: var(--s-6);
+    padding: var(--s-6) var(--s-7);
+    background: var(--color-surface-elev-1);
+    border: 1px solid var(--color-border);
+    border-radius: var(--r-md);
+    transition: all var(--dur-fast) var(--ease-out);
+    text-align: left;
+  }
+  .archive__card:hover {
+    border-color: var(--color-border-strong);
+    background: var(--color-surface-elev-2);
+    transform: translateY(-2px);
+  }
+  .archive__icon {
+    width: 44px; height: 44px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(255, 181, 71, 0.08);
+    border: 1px solid rgba(255, 181, 71, 0.2);
+    display: grid;
+    place-items: center;
+    color: var(--accent-a);
+    font-size: 18px;
+    transition: all var(--dur-fast) var(--ease-out);
+  }
+  .archive__card:hover .archive__icon {
+    background: rgba(255, 181, 71, 0.15);
+    border-color: var(--accent-a);
+  }
+  .archive__body { flex: 1; min-width: 0; }
+  .archive__label {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-text-tertiary);
+    margin-bottom: 2px;
+  }
+  .archive__title {
+    font-size: var(--fs-md);
+    color: var(--color-text-primary);
+    font-weight: 500;
+    margin-bottom: 2px;
+  }
+  .archive__desc {
+    font-size: var(--fs-sm);
+    color: var(--color-text-secondary);
+    line-height: 1.4;
+  }
+  .archive__arrow {
+    flex-shrink: 0;
+    color: var(--color-text-tertiary);
+    font-size: 18px;
+    transition: all var(--dur-fast) var(--ease-out);
+  }
+  .archive__card:hover .archive__arrow {
+    color: var(--accent-a);
+    transform: translate(3px, -3px);
+  }
+  @media (max-width: 520px) {
+    .archive__card { padding: var(--s-5) var(--s-6); gap: var(--s-5); }
+    .archive__desc { display: none; }
+  }
+
+  /* ============================================================
+     SPOTIFY NOW PLAYING
+     ============================================================ */
+  .spotify {
+    margin-top: var(--s-8);
+    padding: var(--s-7);
+    background: var(--color-surface-elev-1);
+    border: 1px solid var(--color-border);
+    border-radius: var(--r-md);
+    position: relative;
+    overflow: hidden;
+  }
+  .spotify::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent-a), transparent);
+    opacity: 0.6;
+  }
+  .spotify__head {
+    display: flex;
+    align-items: center;
+    gap: var(--s-5);
+    margin-bottom: var(--s-6);
+  }
+  .spotify__icon {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: #1db954;
+    display: grid;
+    place-items: center;
+    color: #000;
+    font-size: 18px;
+    flex-shrink: 0;
+    box-shadow: 0 0 20px rgba(29, 185, 84, 0.3);
+  }
+  .spotify__label {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+  }
+  .spotify__label strong {
+    color: var(--color-text-primary);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+  }
+  .spotify__live {
+    display: inline-block;
+    width: 6px; height: 6px;
+    background: #1db954;
+    border-radius: 50%;
+    box-shadow: 0 0 6px #1db954;
+    animation: pulse 2s ease-in-out infinite;
+  }
+  .spotify__img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--r-xs);
+    display: block;
+  }
+
+  /* ============================================================
+     REVEAL ANIMATIONS
+     ============================================================ */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ============================================================
+     RESPONSIVE
+     ============================================================ */
+  @media (max-width: 900px) {
+    .about__grid { grid-template-columns: 1fr; gap: var(--s-8); }
+    .project { grid-template-columns: 1fr; gap: var(--s-5); }
+    .project__num { padding-top: 0; }
+    .project__main { grid-template-columns: 1fr; }
+    .project__thumb { width: 100%; height: 180px; }
+    .project__action { padding-top: 0; }
+    .exp { grid-template-columns: 1fr; gap: var(--s-4); }
+  }
+  @media (max-width: 760px) {
+    :root {
+      --s-10: 64px;
+      --s-9: 40px;
+    }
+    .nav__links { display: none; }
+    .nav__toggle {
+      display: inline-flex;
+      font-size: 20px;
+    }
+    .nav--open .nav__links {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: calc(100% + 12px);
+      left: 0; right: 0;
+      background: rgba(10,10,12,0.95);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--color-border);
+      border-radius: var(--r-lg);
+      padding: var(--s-5);
+    }
+    .stat-grid { grid-template-columns: 1fr; }
+    .hero__meta { gap: var(--s-7); }
+    .container { padding: 0 var(--s-6); }
+    .tree ul ul { flex-direction: column; align-items: center; }
+    .tree li a + a { margin-left: 0; margin-top: var(--s-6); }
+    .tree li a + a::before { display: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jan Kevin Cadampog",
+  "givenName": "Jan Kevin",
+  "familyName": "Cadampog",
+  "jobTitle": ".NET & Software Developer",
+  "description": ".NET Developer and Software Engineer based in Cebu, Philippines. Enterprise solutions across healthcare, automotive, and logistics.",
+  "url": "https://iamjkc.space/",
+  "image": "https://iamjkc.space/assets/img/main.webp",
+  "email": "princejankevin@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cebu City",
+    "addressRegion": "Central Visayas",
+    "addressCountry": "PH"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "OSL International Inc."
+  },
+  "alumniOf": [
+    { "@type": "Organization", "name": "Fujitsu" },
+    { "@type": "Organization", "name": "RD Pawnshop" }
+  ],
+  "knowsAbout": [".NET", "C#", "Angular", "TypeScript", "SQL Server", "MongoDB", "WPF", "ASP.NET MVC", "Full Stack Development"],
+  "sameAs": [
+    "https://ph.linkedin.com/in/iamprincejkc",
+    "https://github.com/iamprincejkc",
+    "https://dev.to/iamprincejkc"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jan Kevin Cadampog — Portfolio",
+  "url": "https://iamjkc.space/",
+  "author": { "@type": "Person", "name": "Jan Kevin Cadampog" },
+  "inLanguage": "en-US"
+}
+</script>
+</head>
+<body>
+
+<!-- ============================================================
+     BACKGROUND LAYERS
+     ============================================================ -->
+<canvas id="particles-canvas" class="canvas-layer"></canvas>
+<canvas id="orb-canvas" class="canvas-layer" aria-hidden="true"></canvas>
+<div class="grid-lines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<!-- ============================================================
+     NAV
+     ============================================================ -->
+<nav class="nav" id="nav" aria-label="Primary">
+  <a href="#home" class="nav__logo">
+    <span class="nav__logo-dot" aria-hidden="true"></span>
+    <span>JKC</span>
+  </a>
+  <ul class="nav__links" id="nav-links">
+    <li><a href="#about" class="nav__link">About</a></li>
+    <li><a href="#projects" class="nav__link">Work</a></li>
+    <li><a href="#experience" class="nav__link">Experience</a></li>
+    <li><a href="#skills" class="nav__link">Stack</a></li>
+    <li><a href="#family" class="nav__link">Family</a></li>
+  </ul>
+  <a href="#contact" class="nav__cta">Contact</a>
+  <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <i class="ri-menu-3-line" aria-hidden="true"></i>
+  </button>
+</nav>
+
+<main>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="home">
+  <div class="hero__inner">
+    <div class="hero__badge">
+      <span class="hero__badge-dot" aria-hidden="true"></span>
+      <span>Available for new opportunities · Cebu, PH</span>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="hero__title-line">
+        <span class="hero__title-word" style="animation-delay: 0.1s">Building</span>
+      </span>
+      <span class="hero__title-line">
+        <span class="hero__title-word hero__title-word--accent" style="animation-delay: 0.25s">software</span>
+        <span class="hero__title-word" style="animation-delay: 0.35s">that</span>
+      </span>
+      <span class="hero__title-line">
+        <span class="hero__title-word" style="animation-delay: 0.45s">moves</span>
+        <span class="hero__title-word" style="animation-delay: 0.55s">enterprises.</span>
+      </span>
+    </h1>
+
+    <p class="hero__subtitle">
+      I'm Jan Kevin Cadampog — a .NET &amp; software developer in Cebu, Philippines, crafting enterprise-grade applications across healthcare, automotive, and logistics.
+    </p>
+
+    <div class="hero__actions">
+      <a href="#projects" class="btn btn--primary">
+        View selected work <i class="ri-arrow-right-line" aria-hidden="true"></i>
+      </a>
+      <a href="assets/pdf/JKC_DEV_RESUME_.pdf" target="_blank" rel="noopener" class="btn btn--ghost">
+        Download résumé <i class="ri-download-line" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <div class="hero__meta">
+      <div class="hero__meta-item"><strong>06</strong>&nbsp;years shipping</div>
+      <div class="hero__meta-item"><strong>10+</strong>&nbsp;projects delivered</div>
+      <div class="hero__meta-item"><strong>.NET</strong>&nbsp;/&nbsp;<strong>Angular</strong>&nbsp;/&nbsp;<strong>SQL</strong></div>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <span class="hero__scroll-line"></span>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="eyebrow reveal">About</div>
+    <h2 class="section-title reveal">Engineer first, <em>craftsman</em> always.</h2>
+    <div class="about__grid">
+      <div class="reveal">
+        <p class="about__lead">
+          I build robust .NET applications, Angular interfaces, and the quiet plumbing that keeps enterprise software honest.
+        </p>
+        <p class="about__body">
+          Over the past six years I've shipped systems for healthcare diagnostics at Fujitsu, global vehicle logistics at OSL, and branch-level financial workflows at RD Pawnshop. My focus is reliability under real-world load — code that reads clearly a year later, handles the edge cases, and earns the trust of the people who depend on it every day.
+        </p>
+      </div>
+      <div class="stat-grid reveal">
+        <div class="stat-card">
+          <span class="stat-card__num">6+</span>
+          <span class="stat-card__label">Years experience</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__num">10+</span>
+          <span class="stat-card__label">Projects delivered</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__num">3</span>
+          <span class="stat-card__label">Industries served</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__num">100%</span>
+          <span class="stat-card__label">Commitment</span>
+        </div>
+      </div>
+
+      <div class="spotify reveal">
+        <div class="spotify__head">
+          <div class="spotify__icon" aria-hidden="true">
+            <i class="ri-spotify-fill"></i>
+          </div>
+          <div class="spotify__label">
+            <strong>Now playing <span class="spotify__live" aria-hidden="true"></span></strong>
+            <span>The soundtrack to my commits</span>
+          </div>
+        </div>
+        <img class="spotify__img"
+             src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31jcy336e6umoa65pg75siec4cdq&cover_image=true&theme=default&show_offline=true&background_color=0a0a0a&interchange=true&bar_color=ffb547&bar_color_cover=true"
+             alt="Currently playing on Spotify" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROJECTS
+     ============================================================ -->
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="eyebrow reveal">Selected Work</div>
+    <h2 class="section-title reveal">Production systems, <em>real users</em>.</h2>
+    <div class="projects__list">
+
+      <article class="project reveal">
+        <div class="project__num">01</div>
+        <div class="project__main">
+          <div class="project__thumb">
+            <img src="assets/img/project-ibc.png" alt="IBC Auto marketplace screenshot" loading="lazy" />
+          </div>
+          <div class="project__content">
+            <h3 class="project__title">IBC Auto</h3>
+            <p class="project__desc">Online platform for global used-vehicle purchase and shipping — with inspection workflows, tracking, and customer support built in.</p>
+            <div class="project__tags">
+              <span class="tag">.NET</span><span class="tag">Angular</span><span class="tag">SQL Server</span><span class="tag">MongoDB</span>
+            </div>
+          </div>
+        </div>
+        <div class="project__action">
+          <a href="https://ibcauto.com/search" target="_blank" rel="noopener" class="project__link">
+            Visit <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__num">02</div>
+        <div class="project__main">
+          <div class="project__thumb">
+            <img src="assets/img/project-gis.webp" alt="Global Inspection Specialists screenshot" loading="lazy" />
+          </div>
+          <div class="project__content">
+            <h3 class="project__title">Global Inspection Specialists</h3>
+            <p class="project__desc">Vehicle certification and roadworthiness platform — brake, suspension, headlight and gas analyzers running through mobile inspection units worldwide.</p>
+            <div class="project__tags">
+              <span class="tag">.NET</span><span class="tag">C#</span><span class="tag">Tailwind</span><span class="tag">TypeScript</span>
+            </div>
+          </div>
+        </div>
+        <div class="project__action">
+          <a href="https://globalinspectionspecialist.com/" target="_blank" rel="noopener" class="project__link">
+            Visit <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__num">03</div>
+        <div class="project__main">
+          <div class="project__thumb">
+            <img src="assets/img/project-jet.webp" alt="Jet Logistics screenshot" loading="lazy" />
+          </div>
+          <div class="project__content">
+            <h3 class="project__title">Jet Logistics</h3>
+            <p class="project__desc">Global transportation infrastructure shipping 12,000+ vehicles annually. Includes a 360° automotive photography suite with branded overlays for listings.</p>
+            <div class="project__tags">
+              <span class="tag">C#</span><span class="tag">.NET</span><span class="tag">Tailwind</span><span class="tag">SQL</span>
+            </div>
+          </div>
+        </div>
+        <div class="project__action">
+          <a href="https://www.jetlogistics.co.jp/" target="_blank" rel="noopener" class="project__link">
+            Visit <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__num">04</div>
+        <div class="project__main">
+          <div class="project__thumb">
+            <img src="assets/img/project-hope.webp" alt="Fujitsu HOPE LifeMark-HX screenshot" loading="lazy" />
+          </div>
+          <div class="project__content">
+            <h3 class="project__title">Fujitsu HOPE LifeMark-HX</h3>
+            <p class="project__desc">WPF-based electronic medical record system for hospitals. Patient data, imaging, and lab results unified into a single clinical workflow.</p>
+            <div class="project__tags">
+              <span class="tag">C#</span><span class="tag">WPF</span><span class="tag">.NET</span>
+            </div>
+          </div>
+        </div>
+        <div class="project__action">
+          <span class="project__link project__link--disabled" aria-disabled="true">
+            Private <i class="ri-lock-line" aria-hidden="true"></i>
+          </span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     EXPERIENCE
+     ============================================================ -->
+<section class="experience" id="experience">
+  <div class="container">
+    <div class="eyebrow reveal">Experience</div>
+    <h2 class="section-title reveal">Six years, <em>three industries</em>.</h2>
+    <div class="experience__list">
+
+      <div class="exp reveal">
+        <div class="exp__period">2025 — Present</div>
+        <div>
+          <h3 class="exp__company">OSL International Inc.</h3>
+          <div class="exp__role">Software Engineer</div>
+          <p class="exp__desc">Full-stack development and maintenance of web applications on .NET and Angular, supporting the global vehicle logistics and inspection stack.</p>
+        </div>
+      </div>
+
+      <div class="exp reveal">
+        <div class="exp__period">2023 — 2025</div>
+        <div>
+          <h3 class="exp__company">Fujitsu</h3>
+          <div class="exp__role">Application System Engineer / Consultant</div>
+          <p class="exp__desc">Led development and testing of enterprise healthcare applications (HOPE LifeMark-HX), coordinating between offshore teams and hospital client requirements.</p>
+        </div>
+      </div>
+
+      <div class="exp reveal">
+        <div class="exp__period">2021 — 2023</div>
+        <div>
+          <h3 class="exp__company">RD Pawnshop</h3>
+          <div class="exp__role">Programmer</div>
+          <p class="exp__desc">Built and maintained .NET MVC applications backed by SQL Server to support branch-level financial workflows.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SKILLS
+     ============================================================ -->
+<section class="skills" id="skills">
+  <div class="container">
+    <div class="eyebrow reveal">Technical Stack</div>
+    <h2 class="section-title reveal">The tools I <em>reach for</em>.</h2>
+    <div class="skills__grid reveal">
+      <div class="skill"><img src="assets/img/skills-dotnet.svg" alt="" /><span class="skill__name">.NET</span></div>
+      <div class="skill"><img src="assets/img/skills-csharp.svg" alt="" /><span class="skill__name">C#</span></div>
+      <div class="skill"><img src="assets/img/skills-angular.svg" alt="" /><span class="skill__name">Angular</span></div>
+      <div class="skill"><img src="assets/img/skills-typescript.svg" alt="" /><span class="skill__name">TypeScript</span></div>
+      <div class="skill"><img src="assets/img/skills-javascript.svg" alt="" /><span class="skill__name">JavaScript</span></div>
+      <div class="skill"><img src="assets/img/skills-html.svg" alt="" /><span class="skill__name">HTML5</span></div>
+      <div class="skill"><img src="assets/img/skills-css.svg" alt="" /><span class="skill__name">CSS3</span></div>
+      <div class="skill"><img src="assets/img/skills-tailwind-css.svg" alt="" /><span class="skill__name">Tailwind</span></div>
+      <div class="skill"><img src="assets/img/skills-bootstrap.svg" alt="" /><span class="skill__name">Bootstrap</span></div>
+      <div class="skill"><img src="assets/img/skills-jquery.svg" alt="" /><span class="skill__name">jQuery</span></div>
+      <div class="skill"><img src="assets/img/skills-sqlserver.svg" alt="" /><span class="skill__name">SQL Server</span></div>
+      <div class="skill"><img src="assets/img/skills-mongodb.svg" alt="" /><span class="skill__name">MongoDB</span></div>
+      <div class="skill"><img src="assets/img/skills-git.svg" alt="" /><span class="skill__name">Git</span></div>
+      <div class="skill"><img src="assets/img/skills-github.svg" alt="" /><span class="skill__name">GitHub</span></div>
+      <div class="skill"><img src="assets/img/skills-flutter.svg" alt="" /><span class="skill__name">Flutter</span></div>
+      <div class="skill"><img src="assets/img/skills-dart.svg" alt="" /><span class="skill__name">Dart</span></div>
+      <div class="skill"><img src="assets/img/skills-material.svg" alt="" /><span class="skill__name">Material</span></div>
+      <div class="skill"><img src="assets/img/skills-visualstudio.svg" alt="" /><span class="skill__name">Visual Studio</span></div>
+      <div class="skill"><img src="assets/img/skills-vscode.svg" alt="" /><span class="skill__name">VS Code</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAMILY
+     ============================================================ -->
+<section class="family" id="family">
+  <div class="container">
+    <div class="eyebrow reveal" style="justify-content:center;">Beyond the work</div>
+    <h2 class="section-title reveal" style="margin-left:auto;margin-right:auto;text-align:center;">Meet my <em>family</em>.</h2>
+    <p class="family__intro reveal">The people who keep the noise quiet, the coffee warm, and the ambition steady.</p>
+
+    <div class="tree reveal" aria-label="Family tree">
+      <ul>
+        <li>
+          <a>
+            <div class="person">
+              <img class="person__avatar" src="assets/img/p.jpg" alt="Joel" loading="lazy" />
+              <div class="person__name">Joel</div>
+              <div class="person__rel">Father</div>
+            </div>
+          </a>
+          <a>
+            <div class="person">
+              <img class="person__avatar" src="assets/img/m.jpg" alt="Belen" loading="lazy" />
+              <div class="person__name">Belen</div>
+              <div class="person__rel">Mother</div>
+            </div>
+          </a>
+          <ul>
+            <li><a><div class="person">
+              <img class="person__avatar" src="assets/img/me.jpg" alt="Jan" loading="lazy" />
+              <div class="person__name">Jan</div>
+              <div class="person__rel">Me</div>
+            </div></a></li>
+            <li><a><div class="person">
+              <img class="person__avatar" src="assets/img/k1.jpg" alt="Kareen" loading="lazy" />
+              <div class="person__name">Kareen</div>
+              <div class="person__rel">Sister</div>
+            </div></a></li>
+            <li><a><div class="person">
+              <img class="person__avatar" src="assets/img/j.jpg" alt="Jepte" loading="lazy" />
+              <div class="person__name">Jepte</div>
+              <div class="person__rel">Brother</div>
+            </div></a></li>
+            <li><a><div class="person">
+              <img class="person__avatar" src="assets/img/k2.jpg" alt="Kim" loading="lazy" />
+              <div class="person__name">Kim</div>
+              <div class="person__rel">Sister</div>
+            </div></a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="eyebrow reveal" style="justify-content:center;">Let's talk</div>
+    <h2 class="contact__title reveal">Got a <em>project</em>?<br />Let's build it.</h2>
+    <a href="mailto:princejankevin@gmail.com" class="contact__email reveal">
+      <i class="ri-mail-line" aria-hidden="true"></i>
+      <span>princejankevin@gmail.com</span>
+    </a>
+    <div class="contact__socials reveal">
+      <a href="https://ph.linkedin.com/in/iamprincejkc" target="_blank" rel="noopener" class="social" aria-label="LinkedIn">
+        <i class="ri-linkedin-fill" aria-hidden="true"></i>
+      </a>
+      <a href="https://github.com/iamprincejkc" target="_blank" rel="noopener" class="social" aria-label="GitHub">
+        <i class="ri-github-fill" aria-hidden="true"></i>
+      </a>
+      <a href="https://dev.to/iamprincejkc" target="_blank" rel="noopener" class="social" aria-label="Dev.to">
+        <i class="ri-code-s-slash-fill" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ARCHIVE
+     ============================================================ -->
+<div class="archive reveal">
+  <a href="archive/" class="archive__card" rel="nofollow noopener" target="_blank">
+    <div class="archive__icon" aria-hidden="true">
+      <i class="ri-archive-line"></i>
+    </div>
+    <div class="archive__body">
+      <div class="archive__label">Archive · v1</div>
+      <div class="archive__title">Previous portfolio</div>
+      <div class="archive__desc">The original <code style="font-family:var(--font-mono);font-size:0.9em;opacity:0.8">jkc_portfolio</code> — kept online for history.</div>
+    </div>
+    <i class="ri-arrow-right-up-line archive__arrow" aria-hidden="true"></i>
+  </a>
+</div>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer__text">© 2026 Jan Kevin Cadampog · Built in Cebu, Philippines</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     SCRIPTS
+     ============================================================ -->
+<script>
+/* ============================================================
+   FLOWING ORB (Canvas 2D — additive layered blobs)
+   ============================================================ */
+(() => {
+  const canvas = document.getElementById('orb-canvas');
+  const ctx = canvas.getContext('2d');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let W, H, DPR, orbX, orbY, scrollY = 0;
+  const mouse = { x: null, y: null, target: { x: 0, y: 0 } };
+
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width = W * DPR;
+    canvas.height = H * DPR;
+    canvas.style.width = W + 'px';
+    canvas.style.height = H + 'px';
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    orbX = W * 0.5;
+    orbY = H * 0.55;
+  }
+  window.addEventListener('resize', resize);
+  resize();
+
+  window.addEventListener('mousemove', (e) => {
+    mouse.target.x = e.clientX;
+    mouse.target.y = e.clientY;
+  }, { passive: true });
+
+  window.addEventListener('scroll', () => {
+    scrollY = window.scrollY;
+  }, { passive: true });
+
+  // Layered orbs — each is a soft radial gradient blob
+  const blobs = [
+    { r: 260, hue: [255, 181, 71],  phase: 0,     speed: 0.0004, amp: 60, alpha: 0.45 },  // amber
+    { r: 220, hue: [166, 200, 255], phase: 1.3,   speed: 0.0006, amp: 80, alpha: 0.38 },  // sky
+    { r: 180, hue: [66, 133, 244],  phase: 2.7,   speed: 0.0008, amp: 100, alpha: 0.32 }, // blue
+    { r: 140, hue: [255, 220, 140], phase: 4.0,   speed: 0.0010, amp: 50, alpha: 0.30 },  // warm white
+  ];
+
+  // Orbiting ring particles — with mouse repel physics (Portfolio2025-style)
+  const ringCount = 120;
+  const ring = [];
+  for (let i = 0; i < ringCount; i++) {
+    const angle = (i / ringCount) * Math.PI * 2;
+    const radius = 300 + (Math.random() - 0.5) * 40;
+    ring.push({
+      angle,
+      baseRadius: radius,
+      size: Math.random() * 1.6 + 0.6,
+      orbitSpeed: 0.0006 + Math.random() * 0.0005,
+      opacity: Math.random() * 0.55 + 0.25,
+      // Current position (starts at base, drifts under repel)
+      x: 0, y: 0,
+      // Density controls how strongly this particle reacts to the cursor
+      density: Math.random() * 25 + 8,
+    });
+  }
+  const REPEL_RADIUS = 180;
+  const REPEL_STRENGTH = 3.5;
+  const EASE_BACK = 18; // higher = slower return
+
+  let t = 0;
+
+  function draw() {
+    t += 1;
+
+    // Ease mouse
+    if (mouse.x === null) { mouse.x = mouse.target.x || W / 2; mouse.y = mouse.target.y || H / 2; }
+    mouse.x += (mouse.target.x - mouse.x) * 0.05;
+    mouse.y += (mouse.target.y - mouse.y) * 0.05;
+
+    // Clear
+    ctx.clearRect(0, 0, W, H);
+
+    // Orb center — drifts with scroll + slight mouse pull
+    const scrollOffset = Math.min(scrollY * 0.3, 300);
+    const mouseX = (mouse.x || W / 2) - W / 2;
+    const mouseY = (mouse.y || H / 2) - H / 2;
+    const cx = orbX + mouseX * 0.03;
+    const cy = orbY - scrollOffset + mouseY * 0.03;
+
+    // Draw blobs with additive-like blending
+    ctx.globalCompositeOperation = 'lighter';
+
+    blobs.forEach((b) => {
+      const time = t * b.speed + b.phase;
+      const ox = Math.cos(time) * b.amp;
+      const oy = Math.sin(time * 1.3) * b.amp * 0.7;
+      const x = cx + ox;
+      const y = cy + oy;
+
+      // Pulsing radius
+      const r = b.r * (1 + Math.sin(time * 2) * 0.04);
+
+      const grad = ctx.createRadialGradient(x, y, 0, x, y, r);
+      const [R, G, B] = b.hue;
+      grad.addColorStop(0.0, `rgba(${R},${G},${B},${b.alpha})`);
+      grad.addColorStop(0.4, `rgba(${R},${G},${B},${b.alpha * 0.3})`);
+      grad.addColorStop(1.0, `rgba(${R},${G},${B},0)`);
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+    // Inner core — bright hotspot
+    const core = ctx.createRadialGradient(cx, cy, 0, cx, cy, 80);
+    core.addColorStop(0, 'rgba(255, 230, 180, 0.5)');
+    core.addColorStop(0.5, 'rgba(255, 181, 71, 0.15)');
+    core.addColorStop(1, 'rgba(255, 181, 71, 0)');
+    ctx.fillStyle = core;
+    ctx.beginPath();
+    ctx.arc(cx, cy, 80, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Orbiting ring particles — with mouse repel physics
+    ring.forEach((p) => {
+      // Advance orbit
+      p.angle += p.orbitSpeed;
+
+      // Target position on the ring (elliptical, following the orb center)
+      const targetX = cx + Math.cos(p.angle) * p.baseRadius;
+      const targetY = cy + Math.sin(p.angle) * p.baseRadius * 0.65;
+
+      // On first frame, initialize at target
+      if (p.x === 0 && p.y === 0) { p.x = targetX; p.y = targetY; }
+
+      // Mouse repel
+      const mx = mouse.x ?? targetX;
+      const my = mouse.y ?? targetY;
+      const dx = mx - p.x;
+      const dy = my - p.y;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+
+      if (dist < REPEL_RADIUS && dist > 0.01) {
+        // Push away from cursor, strength falls off with distance
+        const force = (REPEL_RADIUS - dist) / REPEL_RADIUS;
+        const fx = (dx / dist) * force * p.density * 0.12;
+        const fy = (dy / dist) * force * p.density * 0.12;
+        p.x -= fx * REPEL_STRENGTH;
+        p.y -= fy * REPEL_STRENGTH;
+      } else {
+        // Ease back toward the orbital target
+        p.x += (targetX - p.x) / EASE_BACK;
+        p.y += (targetY - p.y) / EASE_BACK;
+      }
+
+      ctx.fillStyle = `rgba(255, 220, 180, ${p.opacity})`;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+    ctx.globalCompositeOperation = 'source-over';
+
+    if (!reduceMotion) requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+/* ============================================================
+   AMBIENT PARTICLES (subtle dust drifting)
+   ============================================================ */
+(() => {
+  const canvas = document.getElementById('particles-canvas');
+  const ctx = canvas.getContext('2d');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let W, H, DPR;
+  let particles = [];
+  const COUNT = 60;
+
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width = W * DPR;
+    canvas.height = H * DPR;
+    canvas.style.width = W + 'px';
+    canvas.style.height = H + 'px';
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  window.addEventListener('resize', resize);
+  resize();
+
+  class Particle {
+    constructor() { this.reset(true); }
+    reset(initial = false) {
+      this.x = Math.random() * W;
+      this.y = initial ? Math.random() * H : H + 10;
+      this.size = Math.random() * 1.4 + 0.3;
+      this.vy = -(Math.random() * 0.15 + 0.05);
+      this.vx = (Math.random() - 0.5) * 0.1;
+      this.opacity = Math.random() * 0.5 + 0.1;
+      this.twinkle = Math.random() * Math.PI * 2;
+    }
+    update() {
+      this.x += this.vx;
+      this.y += this.vy;
+      this.twinkle += 0.02;
+      if (this.y < -10 || this.x < -10 || this.x > W + 10) this.reset(false);
+    }
+    draw() {
+      const a = this.opacity * (0.5 + Math.sin(this.twinkle) * 0.5);
+      ctx.fillStyle = `rgba(255, 235, 200, ${a})`;
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  for (let i = 0; i < COUNT; i++) particles.push(new Particle());
+
+  function loop() {
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(p => { p.update(); p.draw(); });
+    if (!reduceMotion) requestAnimationFrame(loop);
+  }
+  loop();
+})();
+
+/* ============================================================
+   NAV — scroll state, active link, mobile toggle
+   ============================================================ */
+(() => {
+  const nav = document.getElementById('nav');
+  const toggle = document.getElementById('nav-toggle');
+  const links = document.querySelectorAll('.nav__link');
+  const sections = document.querySelectorAll('main section[id]');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) nav.classList.add('nav--scrolled');
+    else nav.classList.remove('nav--scrolled');
+
+    // Active link
+    const y = window.scrollY + 120;
+    let activeId = '';
+    sections.forEach(s => {
+      if (y >= s.offsetTop) activeId = s.id;
+    });
+    links.forEach(l => {
+      l.classList.toggle('is-active', l.getAttribute('href') === '#' + activeId);
+    });
+  }, { passive: true });
+
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('nav--open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+
+  // Close mobile menu on link click
+  links.forEach(l => l.addEventListener('click', () => {
+    nav.classList.remove('nav--open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+})();
+
+/* ============================================================
+   SCROLL REVEAL
+   ============================================================ */
+(() => {
+  const items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(i => i.classList.add('is-visible'));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  items.forEach(i => io.observe(i));
+})();
+</script>
+
+</body>
+</html>
